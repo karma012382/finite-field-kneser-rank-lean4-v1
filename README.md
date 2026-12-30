@@ -54,6 +54,8 @@ python3 replay_lean.py
 
 Code, Lean 4 formalizations, build manifests, and scripts are released under the **MIT License**; `MANUSCRIPT.md`, `MANUSCRIPT.tex`, and `MANUSCRIPT.pdf` are released under **CC BY 4.0** (see `LICENSE`).
 
+If you build on these results, please cite this release and let us know: https://thebenchmarque.com/karma-research#krForm
+
 ## Peer-Review and Authorship Statement
 
 This preprint has not been peer reviewed. KΛRMA Research directed the research, set the verification standards, reviewed all results, and takes full responsibility for the content. Large language models assisted with proof search, Lean 4 formalization, exact-integer checks, and manuscript drafting.
