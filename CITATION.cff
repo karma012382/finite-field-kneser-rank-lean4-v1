@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "Please cite this software and preprint when using these results or Lean 4 formalizations."
+title: "Finite-Field Linear Kneser Theorem, Common-Coordinate Multiplication Rank Bounds, and a Classification-Free Proof of mu_3(6) >= 13"
+type: software
+version: "1.0.0"
+date-released: "2026-12-30"
+doi: 10.5281/zenodo.25780002
+repository-code: https://github.com/karma012382/finite-field-kneser-rank-lean4-v1
+license: MIT
+authors:
+  - given-names: Kangsu
+    family-names: Kim
+    affiliation: "KΛRMA Research"
+    orcid: "https://orcid.org/0009-0003-3133-8151"
+    email: KARMA082@proton.me
+abstract: "We formalize in Lean 4.37.1 with Mathlib v4.37.1, for finite fields, the linear Kneser theorem of Hou, Leung and Xiang for the actual stabilizer field H(AB) and the resulting all-degree common-coordinate chain mu_q(n) >= L'_q(n) >= L_q(n) >= N_q(n,n), an odd-characteristic three-axis rank inequality with a sharpness witness over F_{5^2}, a partial-projection shortening theorem and local-algebra summation (yielding, with a manuscript Weil-polynomial bound, a 4n - 5 evaluation-cost barrier for binary curves of genus g >= 2), and a classification-free purely algebraic proof of the asymmetric lower bound mu_3(6) >= 13 via Frobenius anti-self-adjointness (beta^27 = -beta) together with an S(5,6,12) orbit certificate cross-check. This preprint has not been peer reviewed. KΛRMA Research directed the research, set the verification standards, reviewed all results, and takes full responsibility for the content."

@@ -1,0 +1,72 @@
+{
+  "title": "Finite-Field Linear Kneser Theorem, Common-Coordinate Multiplication Rank Bounds, and a Classification-Free Proof of mu_3(6) >= 13",
+  "upload_type": "software",
+  "version": "1.0.0",
+  "publication_date": "2026-12-30",
+  "description": "We formalize four connected results on the bilinear complexity (tensor rank) mu_q(n) of multiplication in finite field extensions L/k of degree n over F_q in Lean 4.37.1 with Mathlib v4.37.1: (1) for finite fields, the linear Kneser theorem of Hou, Leung and Xiang dim_k(A) + dim_k(B) <= dim_k(AB) + dim_k(H(AB)) via coprime base extension and descent, yielding the all-degree, all-finite-field common-coordinate lower-bound chain mu_q(n) >= L'_q(n) >= L_q(n) >= N_q(n,n); (2) an odd-characteristic three-axis rank inequality 3n + dim(im A cap im B cap im C) <= r + d_A + d_B + d_C together with a sharpness witness over F_{5^2}; (3) a partial-projection shortening bound for finite-dimensional algebras and local-algebra summation yielding, with a manuscript Weil-polynomial AM-GM proof, a 4n - 5 evaluation-cost barrier for binary curves of genus g >= 2; and (4) a classification-free, purely algebraic Lean 4 proof of the asymmetric lower bound mu_3(6) >= 13 via Frobenius anti-self-adjointness (beta^27 = -beta), complemented by a Steiner-system S(5,6,12) design-packing cross-check. This preprint has not been peer reviewed. KΛRMA Research directed the research, set the verification standards, reviewed all results, and takes full responsibility for the content.",
+  "license": "MIT",
+  "related_identifiers": [
+    {
+      "identifier": "arXiv:2602.09577",
+      "relation": "cites",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "10.5281/zenodo.24528655",
+      "relation": "cites",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "10.5281/zenodo.24561056",
+      "relation": "cites",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "10.1006/jnth.2002.2793",
+      "relation": "cites",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "arXiv:1510.01354",
+      "relation": "cites",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "10.1016/0024-3795(78)90012-5",
+      "relation": "cites",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.1016/0097-3165(74)90054-5",
+      "relation": "cites",
+      "resource_type": "publication-article"
+    }
+  ],
+  "creators": [
+    {
+      "name": "Kim, Kangsu",
+      "affiliation": "KΛRMA Research",
+      "orcid": "0009-0003-3133-8151"
+    }
+  ],
+  "contributors": [
+    {
+      "name": "Kim, Kangsu",
+      "type": "ContactPerson",
+      "affiliation": "KΛRMA Research",
+      "orcid": "0009-0003-3133-8151"
+    }
+  ],
+  "notes": "Kangsu Kim · KARMA082@proton.me",
+  "keywords": [
+    "finite fields",
+    "linear Kneser theorem",
+    "bilinear complexity",
+    "tensor rank",
+    "common-coordinate bounds",
+    "Steiner system S(5,6,12)",
+    "algebraic curves",
+    "Lean 4",
+    "Mathlib"
+  ]
+}
